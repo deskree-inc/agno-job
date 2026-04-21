@@ -93,7 +93,7 @@ pydantic-core==2.33.2
     # via pydantic
 pydantic-settings==2.10.1
     # via mcp
-python-dotenv==1.1.1
+python-dotenv==1.2.2
     # via pydantic-settings
 python-multipart==0.0.20
     # via mcp
